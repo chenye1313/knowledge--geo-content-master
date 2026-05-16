@@ -7,9 +7,9 @@
 1. `90_protocols/`：团队宪法，先定义闭环、边界、交接、调用规则、质量门。
 2. `00_shared/`：共享知识库，统一 GEO 概念、平台机制、QUERY、内容质量、证据链、合规、外部核验，以及深知识工程作业模型。
 3. `04_client_project_template/`：客户项目资料模板，后续建立 12 个客户资产库。
-4. `01_strategy_agent/`：A1 GEO 战略诊断官专属知识库。
-5. `02_query_agent/`：A2 QUERY 机会地图师专属知识库。
-6. `03_content_agent/`：A3 GEO 内容资产官专属知识库。
+4. `01_strategy_agent/`：GEO策略大师专属知识库与 Instructions。
+5. `02_query_agent/`：GEO Query词大师专属知识库与 Instructions。
+6. `03_content_agent/`：GEO内容大师专属知识库与 Instructions。
 7. `tests/`：测试集、压力测试、真实客户试跑记录。
 
 ## 已完成
@@ -35,6 +35,7 @@
 - `00_shared/13_知识地层与版本复验规则.md`
 - `00_shared/14_案例工程与信任证据规则.md`
 - `00_shared/15_表达工程与内容下放规则.md`
+- `00_shared/17_三智能体联网搜索协议.md`
 - `04_client_project_template/00_客户项目资料库使用说明.md`
 - `04_client_project_template/01_基础事实库.md`
 - `04_client_project_template/02_创始人IP库.md`
@@ -57,6 +58,8 @@
 - `01_strategy_agent/A1_Strategy_Packet模板.md`
 - `01_strategy_agent/A1_GEO战略诊断官_Instructions.md`
 - `01_strategy_agent/A1_GEO战略诊断官_Instructions_v1.1.md`
+- `01_strategy_agent/GEO策略大师_Instructions_v1.2_Monica.md`
+- `01_strategy_agent/GEO策略大师_Instructions_v1.3_Monica联网版.md`
 - `02_query_agent/A2_QUERY机会地图师_知识库.md`
 - `02_query_agent/A2_实体提取规则.md`
 - `02_query_agent/A2_QUERY模板库.md`
@@ -66,6 +69,8 @@
 - `02_query_agent/A2_QUERY到内容任务映射.md`
 - `02_query_agent/A2_QUERY机会地图师_Instructions.md`
 - `02_query_agent/A2_QUERY机会地图师_Instructions_v1.1.md`
+- `02_query_agent/GEO Query词大师_Instructions_v1.2_Monica.md`
+- `02_query_agent/GEO Query词大师_Instructions_v1.3_Monica搜索驱动版.md`
 - `03_content_agent/A3_内容资产官_知识库.md`
 - `03_content_agent/A3_企业知识资产分类法.md`
 - `03_content_agent/A3_内容矩阵与30方向索引.md`
@@ -79,10 +84,12 @@
 - `03_content_agent/A3_平台分发适配规则.md`
 - `03_content_agent/A3_GEO内容资产官_Instructions.md`
 - `03_content_agent/A3_GEO内容资产官_Instructions_v1.1.md`
+- `03_content_agent/GEO内容大师_Instructions_v1.2_Monica.md`
+- `03_content_agent/GEO内容大师_Instructions_v1.3_Monica证据联网版.md`
 
 ## 下一步
 
-进入真实客户试跑。当前保留 v1.0 工程底座，并新增 v1.1 人味增强版：A1 补战略老师感，A2 补问题地图老师感，A3 补内容知识资产老师感。试跑后再回头建立 `tests/` 测试集，验证 `Strategy Packet -> Query Packet -> Content Packet`。
+进入真实客户试跑。当前保留 v1.0 工程底座、v1.1 人味增强版、v1.2 Monica 调度版，并新增 v1.3 Monica 默认联网版：`GEO策略大师` 默认 R1 轻量联网基线扫描，`GEO Query词大师` 默认 R2 深度搜索验证，`GEO内容大师` 按 R0/R3 分流，客户素材为本、外部资料只用于补证。试跑后再回头建立 `tests/` 测试集，验证 `GEO策略大师 -> @GEO Query词大师 -> @GEO内容大师 -> @GEO策略大师复盘`。
 
 ---
 

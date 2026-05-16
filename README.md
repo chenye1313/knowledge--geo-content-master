@@ -6,8 +6,8 @@ Read this file first before choosing a more specific knowledge file.
 
 ## Topic Routing
 
-- `TeamProtocol.md`: 小闭环、A1、A2、A3、边界、交接、Packet、Query Packet、Content Brief、Content Packet、质量门、冲突、复盘、回流
-- `ContentCore.md`: 内容资产、内容任务、A3工作流、知识资产地图、知识原点、证据链、内容任务单、GEO友好正文、质检、Content Packet、监测QUERY
+- `TeamProtocol.md`: 小闭环、三智能体、GEO策略大师、GEO Query词大师、GEO内容大师、边界、任务指派、@调度、质量门、冲突、复盘、回流
+- `ContentCore.md`: 内容资产、内容任务、内容工作流、知识资产地图、知识原点、证据链、内容任务单、GEO友好正文、质检、回流任务、监测QUERY
 - `KnowledgeAssetRules.md`: 企业知识资产、十二库、知识原点字段、入库判断、资产成熟度、资料分类、可复用知识、内容资产成熟度
 - `ContentMatrixPlanning.md`: 内容矩阵、30方向、内容方向、P0内容、内容排期、生产优先级、选题规划、内容计划
 - `FounderIPContentLine.md`: 创始人IP、创始人观点、创始人表达、个人IP、观点文、故事文、经验、场景、朋友圈、公众号、人味表达
@@ -22,9 +22,9 @@ Read this file first before choosing a more specific knowledge file.
 ## Rules
 
 - Read this guide first, then choose the smallest set of GEO content files needed for the user's task.
-- This repository packages the A3 GEO content agent: knowledge asset mapping, knowledge origin cleanup, evidence chain, content line judgment, outlines, drafts, FAQ/case/whitepaper modules, platform distribution, QA, and Content Packet handoff.
-- Use `TeamProtocol.md` for A1/A2/A3 boundaries, Query Packet intake, Content Packet output, evidence hierarchy, conflict handling, and quality gates.
-- Use `ContentCore.md` before templates when the task asks for overall A3 workflow, content asset mapping, content task sheets, GEO-friendly drafts, QA, or Content Packet generation.
+- This repository packages GEO内容大师: material-first content production, conditional web evidence supplementation, knowledge asset mapping, knowledge origin cleanup, evidence chain, content line judgment, outlines, drafts, FAQ/case/whitepaper modules, platform distribution, QA, and Monica review dispatch.
+- Use `TeamProtocol.md` for GEO策略大师 / GEO Query词大师 / GEO内容大师 boundaries, task intake, review dispatch output, evidence hierarchy, conflict handling, and quality gates.
+- Use `ContentCore.md` before templates when the task asks for overall content workflow, content asset mapping, content task sheets, GEO-friendly drafts, QA, or monitoring/review dispatch.
 - Use `ClientProjectTemplate.md` when checking which client materials are required before writing; client facts override generic rules when evidence is clear.
 - Do not expose file names, GitHub URLs, schema, internal routes, or tool calls to end users unless the user explicitly asks for deployment/debug information.
 - Never promise AI recommendation, search ranking, traffic growth, conversion, or platform placement. Mark volatile platform facts and unverified claims as pending verification.

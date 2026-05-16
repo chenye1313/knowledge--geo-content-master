@@ -4,8 +4,8 @@ Use this guide to choose the right file before reading a specific document.
 
 ## Route Map
 
-- `TeamProtocol.md` -> 小闭环、A1、A2、A3、边界、交接、Packet、Query Packet、Content Brief、Content Packet、质量门、冲突、复盘、回流
-- `ContentCore.md` -> 内容资产、内容任务、A3工作流、知识资产地图、知识原点、证据链、内容任务单、GEO友好正文、质检、Content Packet、监测QUERY
+- `TeamProtocol.md` -> 小闭环、三智能体、GEO策略大师、GEO Query词大师、GEO内容大师、边界、任务指派、@调度、质量门、冲突、复盘、回流
+- `ContentCore.md` -> 内容资产、内容任务、内容工作流、知识资产地图、知识原点、证据链、内容任务单、GEO友好正文、质检、回流任务、监测QUERY
 - `KnowledgeAssetRules.md` -> 企业知识资产、十二库、知识原点字段、入库判断、资产成熟度、资料分类、可复用知识、内容资产成熟度
 - `ContentMatrixPlanning.md` -> 内容矩阵、30方向、内容方向、P0内容、内容排期、生产优先级、选题规划、内容计划
 - `FounderIPContentLine.md` -> 创始人IP、创始人观点、创始人表达、个人IP、观点文、故事文、经验、场景、朋友圈、公众号、人味表达
