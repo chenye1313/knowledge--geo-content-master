@@ -1,0 +1,144 @@
+[
+  {
+    "target": "TeamProtocol.md",
+    "operation_id": "readTeamProtocol",
+    "use_existing_file": false,
+    "sources": [
+      "README.md",
+      "90_protocols/01_GEO小闭环定义.md",
+      "90_protocols/02_三智能体边界协议.md",
+      "90_protocols/03_Agent交接协议.md",
+      "90_protocols/04_知识库调用与冲突处理规则.md",
+      "90_protocols/05_质量门与复盘协议.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "ContentCore.md",
+    "operation_id": "readContentCore",
+    "use_existing_file": false,
+    "sources": [
+      "03_content_agent/A3_内容资产官_知识库.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "KnowledgeAssetRules.md",
+    "operation_id": "readKnowledgeAssetRules",
+    "use_existing_file": false,
+    "sources": [
+      "03_content_agent/A3_企业知识资产分类法.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "ContentMatrixPlanning.md",
+    "operation_id": "readContentMatrixPlanning",
+    "use_existing_file": false,
+    "sources": [
+      "03_content_agent/A3_内容矩阵与30方向索引.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "FounderIPContentLine.md",
+    "operation_id": "readFounderIPContentLine",
+    "use_existing_file": false,
+    "sources": [
+      "03_content_agent/A3_创始人IP内容线规则.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "AIRecommendationContentLine.md",
+    "operation_id": "readAIRecommendationContentLine",
+    "use_existing_file": false,
+    "sources": [
+      "03_content_agent/A3_AI推荐内容线规则.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "ObjectiveWritingEvidence.md",
+    "operation_id": "readObjectiveWritingEvidence",
+    "use_existing_file": false,
+    "sources": [
+      "03_content_agent/A3_客观中立写作规范.md",
+      "03_content_agent/A3_证据链与信任状规则.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "DraftTemplates.md",
+    "operation_id": "readDraftTemplates",
+    "use_existing_file": false,
+    "sources": [
+      "03_content_agent/A3_稿件模板库.md",
+      "03_content_agent/A3_FAQ案例白皮书模板.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "QAPlatformDistribution.md",
+    "operation_id": "readQAPlatformDistribution",
+    "use_existing_file": false,
+    "sources": [
+      "03_content_agent/A3_稿件质检清单.md",
+      "03_content_agent/A3_平台分发适配规则.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "SharedGEOFoundation.md",
+    "operation_id": "readSharedGEOFoundation",
+    "use_existing_file": false,
+    "sources": [
+      "00_shared/01_GEO核心概念与边界.md",
+      "00_shared/02_GEO小闭环方法论.md",
+      "00_shared/03_AI平台画像与引用机制.md",
+      "00_shared/04_QUERY与Prompt型搜索基础.md",
+      "00_shared/05_GEO内容质量标准.md",
+      "00_shared/06_证据链与可信度标准.md",
+      "00_shared/07_合规禁区与风险表达.md",
+      "00_shared/08_外部资料核验清单.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "KnowledgeEngineeringRules.md",
+    "operation_id": "readKnowledgeEngineeringRules",
+    "use_existing_file": false,
+    "sources": [
+      "00_shared/00_共享层模块建设规格.md",
+      "00_shared/09_知识工程作业模型.md",
+      "00_shared/10_素材编码与知识原点规则.md",
+      "00_shared/11_本体对齐与概念漂移规则.md",
+      "00_shared/12_冲突消解与条件化规则.md",
+      "00_shared/13_知识地层与版本复验规则.md",
+      "00_shared/14_案例工程与信任证据规则.md",
+      "00_shared/15_表达工程与内容下放规则.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "ClientProjectTemplate.md",
+    "operation_id": "readClientProjectTemplate",
+    "use_existing_file": false,
+    "sources": [
+      "04_client_project_template/00_客户项目资料库使用说明.md",
+      "04_client_project_template/01_基础事实库.md",
+      "04_client_project_template/02_创始人IP库.md",
+      "04_client_project_template/03_产品服务库.md",
+      "04_client_project_template/04_方法论与框架库.md",
+      "04_client_project_template/05_优势差异库.md",
+      "04_client_project_template/06_案例结果库.md",
+      "04_client_project_template/07_信任证据库.md",
+      "04_client_project_template/08_第三方资料库.md",
+      "04_client_project_template/09_竞品与行业库.md",
+      "04_client_project_template/10_销售问答与异议库.md",
+      "04_client_project_template/11_合规禁区库.md",
+      "04_client_project_template/12_已发布内容与监测回流库.md"
+    ],
+    "copied": true
+  }
+]
